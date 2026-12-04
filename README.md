@@ -1,13 +1,13 @@
 # Shop POS — Download
 
-**Latest version: 1.9.4**
+**Latest version: 1.9.5**
 
 New computer? [Download ShopPOS-Setup-1.8.0.exe](https://raw.githubusercontent.com/khyam-akbar/shop-pos-updates/main/ShopPOS-Setup-1.8.0.exe) (Windows 10/11, 64-bit).
 After installing, the software updates itself to the newest version.
 
-What's new in 1.9.4:
+What's new in 1.9.5:
 
-Stock page: pick a category (e.g. Western) and the boxes on top show only that category's pieces and stock value. 'All' shows the whole shop.
+Edit a saved bill from Bills > View, pick a past date for a forgotten sale in New Bill, and Cash Out to Bank now shows in 'In account' in Cash Book.
 
 ---
 Already installed? Open the software → **Settings → Software updates → Check for updates → Update now**.

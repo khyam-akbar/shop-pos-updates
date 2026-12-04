@@ -1,11 +1,11 @@
 {
-  "version": "1.9.4",
-  "notes": "Stock page: pick a category (e.g. Western) and the boxes on top show only that category's pieces and stock value. 'All' shows the whole shop.",
-  "date": "2026-12-02",
+  "version": "1.9.5",
+  "notes": "Edit a saved bill from Bills > View, pick a past date for a forgotten sale in New Bill, and Cash Out to Bank now shows in 'In account' in Cash Book.",
+  "date": "2026-12-04",
   "shell": 8,
   "shellHash": "546d569898b0be72",
-  "patchUrl": "https://raw.githubusercontent.com/khyam-akbar/shop-pos-updates/main/ui-1.9.4.json",
-  "patchSize": 177214,
+  "patchUrl": "https://raw.githubusercontent.com/khyam-akbar/shop-pos-updates/main/ui-1.9.5.json",
+  "patchSize": 184126,
   "url": "https://raw.githubusercontent.com/khyam-akbar/shop-pos-updates/main/ShopPOS-Setup-1.8.0.exe",
   "fullVersion": "1.8.0",
   "size": 83662454
