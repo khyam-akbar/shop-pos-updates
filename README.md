@@ -1,13 +1,13 @@
 # Shop POS — Download
 
-**Latest version: 1.9.5**
+**Latest version: 1.9.6**
 
 New computer? [Download ShopPOS-Setup-1.8.0.exe](https://raw.githubusercontent.com/khyam-akbar/shop-pos-updates/main/ShopPOS-Setup-1.8.0.exe) (Windows 10/11, 64-bit).
 After installing, the software updates itself to the newest version.
 
-What's new in 1.9.5:
+What's new in 1.9.6:
 
-Edit a saved bill from Bills > View, pick a past date for a forgotten sale in New Bill, and Cash Out to Bank now shows in 'In account' in Cash Book.
+Cash Out is simpler now: pick an expense sheet (Home, Shop, etc.) or Bank deposit. The extra 'Nobody' option is removed.
 
 ---
 Already installed? Open the software → **Settings → Software updates → Check for updates → Update now**.

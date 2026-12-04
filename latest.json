@@ -1,11 +1,11 @@
 {
-  "version": "1.9.5",
-  "notes": "Edit a saved bill from Bills > View, pick a past date for a forgotten sale in New Bill, and Cash Out to Bank now shows in 'In account' in Cash Book.",
+  "version": "1.9.6",
+  "notes": "Cash Out is simpler now: pick an expense sheet (Home, Shop, etc.) or Bank deposit. The extra 'Nobody' option is removed.",
   "date": "2026-12-04",
   "shell": 8,
   "shellHash": "546d569898b0be72",
-  "patchUrl": "https://raw.githubusercontent.com/khyam-akbar/shop-pos-updates/main/ui-1.9.5.json",
-  "patchSize": 184126,
+  "patchUrl": "https://raw.githubusercontent.com/khyam-akbar/shop-pos-updates/main/ui-1.9.6.json",
+  "patchSize": 184050,
   "url": "https://raw.githubusercontent.com/khyam-akbar/shop-pos-updates/main/ShopPOS-Setup-1.8.0.exe",
   "fullVersion": "1.8.0",
   "size": 83662454
