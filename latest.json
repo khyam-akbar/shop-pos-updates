@@ -1,11 +1,11 @@
 {
-  "version": "1.9.8",
-  "notes": "Profit & Reports now has premium charts: day-by-day sale & net profit, and month-by-month bars for the last 12 months. Cash Out also has a 'Just cash out - not an expense' option.",
+  "version": "1.9.9",
+  "notes": "Reports charts removed - Profit & Reports is back to the simple tables view. The 'Just cash out - not an expense' option stays.",
   "date": "2026-12-05",
   "shell": 8,
   "shellHash": "546d569898b0be72",
-  "patchUrl": "https://raw.githubusercontent.com/khyam-akbar/shop-pos-updates/main/ui-1.9.8.json",
-  "patchSize": 195314,
+  "patchUrl": "https://raw.githubusercontent.com/khyam-akbar/shop-pos-updates/main/ui-1.9.9.json",
+  "patchSize": 184191,
   "url": "https://raw.githubusercontent.com/khyam-akbar/shop-pos-updates/main/ShopPOS-Setup-1.8.0.exe",
   "fullVersion": "1.8.0",
   "size": 83662454
