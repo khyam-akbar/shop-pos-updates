@@ -1,11 +1,11 @@
 {
-  "version": "1.9.7",
-  "notes": "The card glow no longer follows the mouse. Cards now have a soft static glow at the top on hover.",
+  "version": "1.9.8",
+  "notes": "Profit & Reports now has premium charts: day-by-day sale & net profit, and month-by-month bars for the last 12 months. Cash Out also has a 'Just cash out - not an expense' option.",
   "date": "2026-12-05",
   "shell": 8,
   "shellHash": "546d569898b0be72",
-  "patchUrl": "https://raw.githubusercontent.com/khyam-akbar/shop-pos-updates/main/ui-1.9.7.json",
-  "patchSize": 184025,
+  "patchUrl": "https://raw.githubusercontent.com/khyam-akbar/shop-pos-updates/main/ui-1.9.8.json",
+  "patchSize": 195314,
   "url": "https://raw.githubusercontent.com/khyam-akbar/shop-pos-updates/main/ShopPOS-Setup-1.8.0.exe",
   "fullVersion": "1.8.0",
   "size": 83662454
