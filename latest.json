@@ -1,11 +1,11 @@
 {
-  "version": "1.9.6",
-  "notes": "Cash Out is simpler now: pick an expense sheet (Home, Shop, etc.) or Bank deposit. The extra 'Nobody' option is removed.",
-  "date": "2026-12-04",
+  "version": "1.9.7",
+  "notes": "The card glow no longer follows the mouse. Cards now have a soft static glow at the top on hover.",
+  "date": "2026-12-05",
   "shell": 8,
   "shellHash": "546d569898b0be72",
-  "patchUrl": "https://raw.githubusercontent.com/khyam-akbar/shop-pos-updates/main/ui-1.9.6.json",
-  "patchSize": 184050,
+  "patchUrl": "https://raw.githubusercontent.com/khyam-akbar/shop-pos-updates/main/ui-1.9.7.json",
+  "patchSize": 184025,
   "url": "https://raw.githubusercontent.com/khyam-akbar/shop-pos-updates/main/ShopPOS-Setup-1.8.0.exe",
   "fullVersion": "1.8.0",
   "size": 83662454
