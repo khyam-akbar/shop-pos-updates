@@ -1,0 +1,12 @@
+{
+  "version": "1.20.0",
+  "notes": "New font across the whole software (Inter) - easier to read, and small text is bigger now. Bills print the same as before.",
+  "date": "2026-12-11",
+  "shell": 9,
+  "shellHash": "33e707950c4759be",
+  "patchUrl": "https://raw.githubusercontent.com/khyam-akbar/shop-pos-updates/main/ui-1.20.0.json",
+  "patchSize": 359787,
+  "url": "https://raw.githubusercontent.com/khyam-akbar/shop-pos-updates/main/ShopPOS-Setup-1.19.0.exe",
+  "fullVersion": "1.19.0",
+  "size": 83787233
+}
