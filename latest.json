@@ -1,0 +1,12 @@
+{
+  "version": "1.28.0",
+  "notes": "Contact Owner button in the sidebar. WhatsApp opens with a ready message (shop name and Machine ID).",
+  "date": "2026-12-19",
+  "shell": 13,
+  "shellHash": "62c249fbc50a63d1",
+  "patchUrl": "https://raw.githubusercontent.com/khyam-akbar/shop-pos-updates/main/ui-1.28.0.json",
+  "patchSize": 426079,
+  "url": "https://raw.githubusercontent.com/khyam-akbar/shop-pos-updates/main/ShopPOS-Setup-1.28.0.exe",
+  "fullVersion": "1.28.0",
+  "size": 83770867
+}
