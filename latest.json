@@ -1,0 +1,12 @@
+{
+  "version": "1.37.1",
+  "notes": "Bills / Sales now counts only the difference the customer paid on an exchange bill.",
+  "date": "2026-12-24",
+  "shell": 18,
+  "shellHash": "686ab15de3601974",
+  "patchUrl": "https://raw.githubusercontent.com/khyam-akbar/shop-pos-updates/main/ui-1.37.1.json",
+  "patchSize": 474219,
+  "url": "https://raw.githubusercontent.com/khyam-akbar/shop-pos-updates/main/NovaPOS-Setup-1.37.0.exe",
+  "fullVersion": "1.37.0",
+  "size": 83840173
+}
